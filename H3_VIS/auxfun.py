@@ -1,0 +1,6 @@
+"""
+Auxiliary functions
+
+JCA
+"""
+

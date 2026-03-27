@@ -1,0 +1,16 @@
+# Requirements for imports used in the project
+# - pandas, geopandas, shapely, h3, matplotlib, numpy, pydeck
+# Note: geopandas (and some of its dependencies like fiona/GDAL) may
+# require system packages on macOS (e.g., via `brew install gdal proj`).
+
+numpy>=1.23
+pandas>=1.5
+shapely>=2.0
+geopandas>=0.13
+h3>=3.7.0
+matplotlib>=3.5
+pydeck>=0.8
+
+# Optional (helpful GIS / IO extras):
+# fiona>=1.9
+# pyproj>=3.5
